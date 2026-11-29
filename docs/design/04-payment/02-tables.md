@@ -354,7 +354,7 @@
 | | 조회 시작 일시 | rangeStartAt | 대상 일자 한국 시간 0시입니다. |
 | | 조회 종료 일시 | rangeEndAt | 시작 + 1일입니다(포함 안 함). |
 | | 실행자 구분 | runByType | 정기 작업 또는 관리자 재실행입니다. |
-| | 실행자ID | runById | 관리자일 때 필수입니다. |
+| FK | 실행자ID | runById | 관리자일 때 필수입니다. 관리자 FK입니다(X-01). |
 | | 대사 실행 상태 | status | 실행 중, 완료, 실패 중 하나입니다. |
 | | 우리 승인 건수 | ourApproveCount | 우리 DB의 승인(입금 확인 포함) 건수입니다. |
 | | 우리 승인 금액 | ourApproveAmount | 위 건들의 금액 합입니다. |
@@ -408,7 +408,7 @@
 | FK | 처리로 만든 결제 취소 순번 | resolvedCancelSeq | 보상 취소로 해결했으면 필수입니다. |
 | | 처리 내용 | resolutionNote | 해결이면 필수입니다. |
 | | 처리자 구분 | resolvedByType | 관리자 또는 시스템입니다. |
-| | 처리자ID | resolvedById | 관리자ID입니다. |
+| FK | 처리자ID | resolvedById | 관리자ID입니다. 관리자 FK입니다(X-01). |
 | | 해결 일시 | resolvedAt | 해결이면 필수입니다. |
 | | 생성일시 | createdAt | 데이터가 처음 생성된 시간입니다. 차이를 찾은 일시로도 씁니다. |
 | | 생성자 | createdBy | 데이터를 생성한 사용자 |
